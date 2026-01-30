@@ -1,0 +1,72 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    /* background-color: chartreuse; */
+}
+body{
+    background-image: url('image/backgroundimage.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+
+}
+.head{
+    text-align: center;
+    color: blue;
+}
+
+.search {
+  display: flex;
+  justify-content: center; /* Centers horizontally along the main axis */
+  align-items: center;     /* Centers vertically along the cross axis */
+  /* Optional: ensure the container has a height, e.g., for full page centering */
+  min-height: 40vh;
+}
+input[type=text]{
+    width: 150px;
+    height: 30px;
+    border-radius: 30px;
+    text-align: center;
+}
+.search-icon{
+    border-radius: 50%;
+    background-color: #fff;
+
+}
+.search-img{
+    background-color: #fff;
+    width: 30px;
+    height: 27px;
+    border-radius: 50%;
+    border-color: none;
+    
+}
+.city-name{
+    background-color: #fff;
+}
+.weather-icon{
+    height: 224px;
+    width: 224px;
+}
+.weather{
+    display: none;
+    /* position: ; */
+}
+.error{
+    display: none;
+}
+
+.card{
+    width: 90%;
+    max-width: 500px;
+    background-color: #fff;
+    margin: 100px auto 0;
+
+}
+.log{
+    color: white;
+    text-decoration: none;
+    /* display: flex;
+    justify-self: right;
+    align-items: right; */
+}
